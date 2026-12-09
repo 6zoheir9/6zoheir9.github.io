@@ -6,7 +6,7 @@ title: "Zoheir's Portfolio"
 # Welcome! 
 My name is Zoheir Shaikh. 
 I am a Master’s student in Cybersecurity at the University of Houston with hands-on experience in security testing and automation, alert triage, and threat research.  
-My current focus is Blue Team / SOC Analysis. Long-term, I'm working towards OT/ICS Security, using hands-on labs to bridge IT security fundamentals into industrial control environments.
+My current focus is Blue Team / Security Operations. Long-term, I'm planning to pivot myself into OT/ICS Security, using hands-on labs to bridge IT security fundamentals into industrial control environments.
 
 Feel free to explore my Portfolio Website via the CLI or Navigation.
 
